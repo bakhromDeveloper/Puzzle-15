@@ -1,4 +1,4 @@
-package uz.gita.puzzle15;
+package uz.bakhrom.puzzle15;
 
 import org.junit.Test;
 

@@ -1,4 +1,4 @@
-package uz.gita.puzzle15.views;
+package uz.bakhrom.puzzle15.views;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.AppCompatImageButton;
@@ -6,7 +6,7 @@ import androidx.appcompat.widget.AppCompatImageButton;
 import android.os.Bundle;
 import android.widget.Toast;
 
-import uz.gita.puzzle15.R;
+import uz.bakhrom.puzzle15.R;
 
 public class StatisticsActivity extends AppCompatActivity {
 

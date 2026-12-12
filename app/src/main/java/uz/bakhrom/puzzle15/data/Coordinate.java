@@ -1,4 +1,4 @@
-package uz.gita.puzzle15.data;
+package uz.bakhrom.puzzle15.data;
 
 public class Coordinate {
     private int x;

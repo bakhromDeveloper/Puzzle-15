@@ -1,4 +1,4 @@
-package uz.gita.puzzle15.data;
+package uz.bakhrom.puzzle15.data;
 
 import android.content.Context;
 import android.content.SharedPreferences;

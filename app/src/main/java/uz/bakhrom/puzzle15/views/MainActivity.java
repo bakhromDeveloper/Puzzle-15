@@ -1,4 +1,4 @@
-package uz.gita.puzzle15.views;
+package uz.bakhrom.puzzle15.views;
 
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -7,7 +7,7 @@ import android.net.Uri;
 import android.os.Bundle;
 import android.widget.LinearLayout;
 
-import uz.gita.puzzle15.R;
+import uz.bakhrom.puzzle15.R;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -36,7 +36,7 @@ public class MainActivity extends AppCompatActivity {
         btnShare.setOnClickListener(v -> {
             Intent sendIntent = new Intent();
             sendIntent.setAction(Intent.ACTION_SEND);
-            String s = "https://play.google.com/store/apps/details?id=" + this.getApplicationContext().getPackageName() + "";
+            String s = "https://github.com/bakhromDeveloper/Puzzle-15";
             sendIntent.putExtra(Intent.EXTRA_TEXT, s);
             sendIntent.setType("text/plain");
 

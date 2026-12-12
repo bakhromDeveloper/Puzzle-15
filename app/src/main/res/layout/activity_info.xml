@@ -24,13 +24,13 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="match_parent"
-            android:layout_marginStart="30dp"
+            android:layout_marginStart="8dp"
             android:layout_gravity="center"
             android:gravity="center"
             android:fontFamily="@font/font_pacifico"
             android:text=" Puzzle 15 "
             android:textColor="#fff"
-            android:textSize="42sp"
+            android:textSize="34sp"
             android:textStyle="bold" />
     </LinearLayout>
 
@@ -50,12 +50,10 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
-                    android:fontFamily="@font/nunito_black"
-                    android:justificationMode="inter_word"
-                    android:text="\tThe 15 puzzle is a sliding puzzle having 15 square tiles numbered 1–15 in a frame that is 4 tiles high and 4 tiles wide, leaving one unoccupied tile position. The goal of the puzzle is to place the tiles in numerical order. Named for the number of tiles in the frame, the 15 puzzle may also be called a 16 puzzle, alluding to its total tile capacity. Similar names are used for different sized variants of the 15 puzzle, such as the 8 puzzle that has 8 tiles in a 3×3 frame.\n\tThis program was developed by Primqulov Bahrom, a student of the GITA educational center, to gain practical skills."
-                    android:textColor="#fff"
-                    android:textSize="26sp"
-                    android:textStyle="bold" />
+                    android:lineSpacingExtra="5dp"
+                    android:text="The 15 puzzle is a sliding puzzle having 15 square tiles numbered 1–15 in a frame that is 4 tiles high and 4 tiles wide, leaving one unoccupied tile position. The goal of the puzzle is to place the tiles in numerical order. Named for the number of tiles in the frame, the 15 puzzle may also be called a 16 puzzle, alluding to its total tile capacity. Similar names are used for different sized variants of the 15 puzzle, such as the 8 puzzle that has 8 tiles in a 3×3 frame.\n\nTap a tile next to the empty cell to slide it. Your moves and time are counted, and an unfinished game is kept until you come back.\n\nDeveloped by Bahrom Primqulov at GITA Academy."
+                    android:textColor="#F2FFFFFF"
+                    android:textSize="17sp" />
                <!-- <ImageView
                     android:layout_width="300dp"
                     android:src="@drawable/img_2"

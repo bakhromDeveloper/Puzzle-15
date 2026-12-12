@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'uz.gita.puzzle15'
+    namespace 'uz.bakhrom.puzzle15'
     compileSdk 33
 
     defaultConfig {
-        applicationId "uz.gita.puzzle15"
+        applicationId "uz.bakhrom.puzzle15"
         minSdk 24
         targetSdk 33
         versionCode 1

@@ -1,4 +1,4 @@
-package uz.gita.puzzle15.views;
+package uz.bakhrom.puzzle15.views;
 //
 
 import androidx.appcompat.app.AlertDialog;
@@ -22,9 +22,9 @@ import java.util.List;
 import java.util.Timer;
 import java.util.TimerTask;
 
-import uz.gita.puzzle15.R;
-import uz.gita.puzzle15.data.Coordinate;
-import uz.gita.puzzle15.data.LocalStorage;
+import uz.bakhrom.puzzle15.R;
+import uz.bakhrom.puzzle15.data.Coordinate;
+import uz.bakhrom.puzzle15.data.LocalStorage;
 
 public class GameActivity extends AppCompatActivity {
     private AppCompatImageButton audio_on;
@@ -44,7 +44,7 @@ public class GameActivity extends AppCompatActivity {
     private static MediaPlayer player;
     private static MediaPlayer music;
 
-    private String str = "00:00";
+    private String str = "00 : 00";
 
     {
         empty = new Coordinate(3, 3);
@@ -83,7 +83,7 @@ public class GameActivity extends AppCompatActivity {
             timer.cancel();
             timer = new Timer();
             timecount = 0;
-            String s = "00:00";
+            String s = "00 : 00";
             time.setText(s);
             shuffle();
             loadViews();
@@ -305,9 +305,7 @@ public class GameActivity extends AppCompatActivity {
             View view = LayoutInflater.from(this).inflate(R.layout.activity_dialog, null);
 
             LinearLayout dialog_home = view.findViewById(R.id.dialog_home);
-            dialog_home.setOnClickListener(v -> {
-                finish();
-            });
+            
 
             TextView dialog_counter = view.findViewById(R.id.dialog_counter);
             dialog_counter.setText(counter + "");
@@ -321,6 +319,14 @@ public class GameActivity extends AppCompatActivity {
                     .create();
             dialog.getWindow().setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
             dialog.show();
+            dialog_home.setOnClickListener(v -> {
+                dialog.dismiss();
+                counter = 0;
+                timecount = 0;
+                str = "00 : 00";
+                shuffle();
+                finish();
+            });
 
 
             LinearLayout dialog_next = view.findViewById(R.id.dialog_next);
@@ -329,7 +335,7 @@ public class GameActivity extends AppCompatActivity {
 //                bestnumberTextView.setText(counter + "");
                 counter = 0;
                 timecount = 0;
-                str = "00:00";
+                str = "00 : 00";
                 timer = new Timer();
                 timerCount();
                 counterTextView.setText(counter + "");

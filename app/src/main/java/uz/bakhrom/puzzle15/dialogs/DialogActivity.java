@@ -1,10 +1,10 @@
-package uz.gita.puzzle15.dialogs;
+package uz.bakhrom.puzzle15.dialogs;
 
 import androidx.appcompat.app.AppCompatActivity;
 
 import android.os.Bundle;
 
-import uz.gita.puzzle15.R;
+import uz.bakhrom.puzzle15.R;
 
 public class DialogActivity extends AppCompatActivity {
 
